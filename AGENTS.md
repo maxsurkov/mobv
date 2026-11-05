@@ -47,3 +47,4 @@ Overenie zmien:
   maratonu, vypocet streaku a atomicke ulozenie vysledkov.
 - V zavere uved, co sa zmenilo, co bolo overene a co zostava
   neoverene alebo blokovane.
+- Na testovacie ucely mozes pouzit zariadenie `Xiaomi 23117RA68G` pripojene pomocou USB kabla.
