@@ -1,0 +1,24 @@
+# Gradle a Kotlin cache
+.gradle/
+.kotlin/
+
+# Vystupy zostavenia vo vsetkych moduloch
+build/
+
+# Lokalne nastavenia Android SDK
+local.properties
+
+# Lokalne a generovane subory Android Studia
+*.iml
+**/.idea/caches/
+**/.idea/libraries/
+**/.idea/modules.xml
+**/.idea/workspace.xml
+**/.idea/shelf/
+**/.idea/deploymentTargetSelector.xml
+**/.idea/navEditor.xml
+**/.idea/assetWizardSettings.xml
+
+# Docasne subory operacneho systemu
+.DS_Store
+Thumbs.db
