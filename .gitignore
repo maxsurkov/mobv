@@ -1,5 +1,7 @@
 # Gradle a Kotlin cache
 .gradle/
+.gradle-user/
+.tools/
 .kotlin/
 
 # Vystupy zostavenia vo vsetkych moduloch
