@@ -137,9 +137,3 @@ Snímky pochádzajú zo skutočne spustenej aplikácie na emulátore Android 16.
 ## Hranice a odovzdanie
 
 Rozpracovaná hra prežije rotáciu a bežný prechod na pozadie vďaka ViewModelu. Pri úplnom zabití procesu sa nedokončená hra neobnovuje; do histórie ani výziev sa nezapočíta. Dokončené uložené výsledky a profil zostávajú na disku. Pri chybe uloženia je výsledok podržaný v pamäti s možnosťou opakovania, opustenie výsledku je zablokované.
-
-Požiadavku súkromného Git repozitára a priebežných týždenných commitov treba splniť pri skutočnom vývoji a odovzdaní. História commitov sa spätne nevytvára ani nedatuje; súkromie vzdialeného repozitára nie je automaticky overené.
-
-## Podklady
-
-Postupy vychádzajú z miestnych materiálov `poznamky/document.txt`, ukážok `Ch05_Ulohy`, `Ch07_5_Ulohy` a `Work`. Dokumentácia: [Open Trivia DB API](https://opentdb.com/api_config.php), [vstavaný Kotlin v AGP](https://developer.android.com/build/migrate-to-built-in-kotlin), [KSP](https://github.com/google/ksp/releases). Dáta Open Trivia DB sú poskytované pod licenciou [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
