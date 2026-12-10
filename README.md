@@ -134,6 +134,3 @@ Snímky pochádzajú zo skutočne spustenej aplikácie na emulátore Android 16.
 
 [Snímka histórie](docs/screenshots/history.png)
 
-## Hranice a odovzdanie
-
-Rozpracovaná hra prežije rotáciu a bežný prechod na pozadie vďaka ViewModelu. Pri úplnom zabití procesu sa nedokončená hra neobnovuje; do histórie ani výziev sa nezapočíta. Dokončené uložené výsledky a profil zostávajú na disku. Pri chybe uloženia je výsledok podržaný v pamäti s možnosťou opakovania, opustenie výsledku je zablokované.
